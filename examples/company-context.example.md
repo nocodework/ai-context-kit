@@ -49,4 +49,4 @@ _Last updated: 2026-06_
 Never overpromise timelines to win a deal. Under-promise, over-deliver, keep clients for years.
 
 ---
-_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Put this in a shared ChatGPT/Claude Project, a Gemini Gem, CLAUDE.md, or your editor's AI rules — and keep it updated._
+_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Put this in a shared ChatGPT/Claude Project, a Gemini skill, CLAUDE.md, or your editor's AI rules — and keep it updated._

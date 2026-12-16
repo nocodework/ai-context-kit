@@ -50,4 +50,4 @@ _The key people in a deal._
 _What any AI should know to represent us well._
 
 ---
-_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Put this in a shared ChatGPT/Claude Project, a Gemini Gem, CLAUDE.md, or your editor's AI rules — and keep it updated._
+_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Put this in a shared ChatGPT/Claude Project, a Gemini skill, CLAUDE.md, or your editor's AI rules — and keep it updated._

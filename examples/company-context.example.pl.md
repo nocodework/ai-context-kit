@@ -49,4 +49,4 @@ _Ostatnia aktualizacja: 2026-06_
 Nigdy nie obiecujemy terminów na wyrost, żeby wygrać deal. Mniej obiecuj, więcej dowoź, trzymaj klientów latami.
 
 ---
-_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć do współdzielonego Projektu w ChatGPT/Claude, Gema w Gemini, CLAUDE.md albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._
+_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć do współdzielonego Projektu w ChatGPT/Claude, umiejętności w Gemini, CLAUDE.md albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._

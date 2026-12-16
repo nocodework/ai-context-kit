@@ -44,4 +44,4 @@ _2–3 zdania: doświadczenie, dziedziny, które naprawdę znasz, kilka konkretn
 _Co dowolne AI powinno o Tobie wiedzieć._
 
 ---
-_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć to do CLAUDE.md, Projektu w ChatGPT/Claude, Gema w Gemini albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._
+_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć to do CLAUDE.md, Projektu w ChatGPT/Claude, umiejętności w Gemini albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._
