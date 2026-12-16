@@ -25,7 +25,7 @@
   <g font-size="14" font-weight="600">
     <rect x="500" y="38" width="222" height="42" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/><text x="520" y="64" fill="#18181B">ChatGPT — Projects</text>
     <rect x="500" y="90" width="222" height="42" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/><text x="520" y="116" fill="#18181B">Claude — Projects</text>
-    <rect x="500" y="142" width="222" height="42" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/><text x="520" y="168" fill="#18181B">Gemini — Gems</text>
+    <rect x="500" y="142" width="222" height="42" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/><text x="520" y="168" fill="#18181B">Gemini — Skills</text>
     <rect x="500" y="194" width="222" height="42" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/><text x="520" y="220" fill="#18181B">Cursor rules</text>
     <rect x="500" y="246" width="222" height="42" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/><text x="520" y="272" fill="#18181B">CLAUDE.md (Claude Code)</text>
   </g>

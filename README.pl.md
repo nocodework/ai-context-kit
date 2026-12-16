@@ -67,7 +67,8 @@ Masz jeden plik Markdown. Oto gdzie go wstawić, żeby AI faktycznie go używał
 - *Claude Code:* wrzuć do **`CLAUDE.md`** w katalogu repo (albo `~/.claude/CLAUDE.md` dla wszystkich projektów). Ładuje się automatycznie co sesję — bez wklejania.
 
 **Gemini**
-- *Gems:* utwórz Gem → wklej kontekst w **instrukcje** Gema. Albo załącz `.md` w zwykłym czacie.
+- *Umiejętności:* Dostosuj → **Umiejętności** → utwórz umiejętność → wklej kontekst w jej **instrukcje**, a w opisie napisz, kiedy ma działać. Gemini użyje jej, gdy będzie pasować do rozmowy, albo wywołasz ją po nazwie. Możesz też załączyć `.md` w zwykłym czacie.
+- Umiejętności zastępują Gemy: na osobistych kontach Google Gemy znikają 17 grudnia 2026, a na kontach Workspace w marcu 2027 ([Pomoc Google](https://support.google.com/gemini/answer/18560919?hl=pl)).
 
 **Cursor / edytory AI**
 - Zapisz jako **`.cursor/rules/context.mdc`** z `alwaysApply: true` we frontmatterze — treść Markdown zostaje bez zmian. (`.cursorrules` wciąż działa, ale to podejście legacy.)
