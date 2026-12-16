@@ -67,7 +67,8 @@ You wrote one Markdown file. Here's where to put it so the AI actually uses it. 
 - *Claude Code:* put it in **`CLAUDE.md`** at your repo root (or `~/.claude/CLAUDE.md` for all projects). It's loaded automatically every session — no pasting.
 
 **Gemini**
-- *Gems:* create a Gem → paste the context into the Gem's **instructions**. Or attach the `.md` file in a normal chat.
+- *Skills:* Customize → **Skills** → create a skill → paste the context into its **instructions**, and say in the description when to use it. Gemini applies it when it's relevant, or you call it by name in a chat. Or attach the `.md` file in a normal chat.
+- Skills replace Gems: on personal Google accounts Gems are removed on December 17, 2026, on Workspace accounts in March 2027 ([Google Help](https://support.google.com/gemini/answer/18560919)).
 
 **Cursor / AI IDEs**
 - Save it as **`.cursor/rules/context.mdc`** with `alwaysApply: true` in its frontmatter — the Markdown body stays as-is. (`.cursorrules` still works but is legacy.)
