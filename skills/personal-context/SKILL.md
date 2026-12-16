@@ -43,12 +43,12 @@ Use the templates' `##` headings, in the file's language:
 
 End the file with the templates' footer line, in the file's language:
 
-- English: `_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Drop this into CLAUDE.md, a ChatGPT/Claude Project, a Gemini Gem, or your editor's AI rules — and keep it updated._`
-- Polish: `_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć to do CLAUDE.md, Projektu w ChatGPT/Claude, Gema w Gemini albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._`
+- English: `_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Drop this into CLAUDE.md, a ChatGPT/Claude Project, a Gemini skill, or your editor's AI rules — and keep it updated._`
+- Polish: `_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć to do CLAUDE.md, Projektu w ChatGPT/Claude, umiejętności w Gemini albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._`
 
 Then tell the user:
 
 - the **full path** of the file you wrote — and if that directory is a shared or git-tracked repo, warn them not to commit personal details by accident;
-- where to put it: `CLAUDE.md`, a ChatGPT/Claude Project, a Gemini Gem, or their editor's AI rules — per-tool steps at https://github.com/nocodework/ai-context-kit#use-your-context-in-any-ai-tool — and to update it as things change.
+- where to put it: `CLAUDE.md`, a ChatGPT/Claude Project, a Gemini skill, or their editor's AI rules — per-tool steps at https://github.com/nocodework/ai-context-kit#use-your-context-in-any-ai-tool — and to update it as things change.
 
 Offer to also append it to `~/.claude/CLAUDE.md` (global and private). Only offer the repo's own `CLAUDE.md` after warning that it may be committed and shared with the team.

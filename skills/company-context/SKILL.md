@@ -44,12 +44,12 @@ Use the templates' `##` headings, in the file's language:
 
 End the file with the templates' footer line, in the file's language:
 
-- English: `_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Put this in a shared ChatGPT/Claude Project, a Gemini Gem, CLAUDE.md, or your editor's AI rules — and keep it updated._`
-- Polish: `_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć do współdzielonego Projektu w ChatGPT/Claude, Gema w Gemini, CLAUDE.md albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._`
+- English: `_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Put this in a shared ChatGPT/Claude Project, a Gemini skill, CLAUDE.md, or your editor's AI rules — and keep it updated._`
+- Polish: `_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć do współdzielonego Projektu w ChatGPT/Claude, umiejętności w Gemini, CLAUDE.md albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._`
 
 Then tell the user:
 
 - the **full path** of the file you wrote;
-- where to put it: a shared ChatGPT/Claude Project (so the whole team's chats use it), a Gemini Gem, `CLAUDE.md`, or their editor's AI rules — per-tool steps at https://github.com/nocodework/ai-context-kit#use-your-context-in-any-ai-tool — and to keep it updated. If the file names real clients or internal sales know-how, remind them to share it only in private/team spaces, not publicly.
+- where to put it: a shared ChatGPT/Claude Project (so the whole team's chats use it), a Gemini skill, `CLAUDE.md`, or their editor's AI rules — per-tool steps at https://github.com/nocodework/ai-context-kit#use-your-context-in-any-ai-tool — and to keep it updated. If the file names real clients or internal sales know-how, remind them to share it only in private/team spaces, not publicly.
 
 Offer to append it to an existing `CLAUDE.md` if present.

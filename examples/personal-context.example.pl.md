@@ -42,4 +42,4 @@ Dziesięć lat w operacjach, ostatnie cztery przy budowie wewnętrznych narzędz
 Cenię czas ponad skalę. Kontruj, jeśli pomysł dokłada złożoności za małą korzyść.
 
 ---
-_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć to do CLAUDE.md, Projektu w ChatGPT/Claude, Gema w Gemini albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._
+_Zrobione z [ai-context-kit](https://github.com/nocodework/ai-context-kit). Wrzuć to do CLAUDE.md, Projektu w ChatGPT/Claude, umiejętności w Gemini albo reguł AI w Twoim edytorze — i aktualizuj przy zmianach._

@@ -42,4 +42,4 @@ Ten years in operations, the last four building internal tools and automations. 
 I value my time over scale. Push back if a suggestion adds complexity for little gain.
 
 ---
-_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Drop this into CLAUDE.md, a ChatGPT/Claude Project, a Gemini Gem, or your editor's AI rules — and keep it updated._
+_Built with [ai-context-kit](https://github.com/nocodework/ai-context-kit). Drop this into CLAUDE.md, a ChatGPT/Claude Project, a Gemini skill, or your editor's AI rules — and keep it updated._
